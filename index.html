@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background: #b4cf2e;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        .div{
+            height: 60px;
+            width: 60px;
+            border: 20px solid black;
+            border-radius: 50% 50% 0 50%;
+            background: aliceblue;
+        }
+
+        .div3{
+            height: 20px;
+            width: 40px;
+            background: #000;
+            position: absolute;
+            transform: rotate(-45deg);
+        }
+
+        .div1{
+            position: absolute;
+            top: -150%;
+            left: -50%;
+            transform: translateY(-50%) translateX(-50%);
+            transform-origin: top left;
+        }
+        .div2{
+            position: absolute;
+            transform: translateX(50%) translateY(49.6%) rotate(180deg);
+            right: -49%;
+            bottom: -150%;
+        }
+        
+        .div4{
+            height: 20px;
+            width: 40px;
+            background: #000;
+            position: absolute;
+            transform: rotate(45deg);
+        }
+        
+    </style>
+</head>
+<body>
+<div>
+    <div class="div3">
+        <div class="div1 div"></div>
+        <div class="div2 div"></div>
+    </div>
+    <div class="div4">
+        <div class="div1 div"></div>
+        <div class="div2 div"></div>
+    </div>
+</div>
+</body>
+</html>
